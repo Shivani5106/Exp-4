@@ -17,17 +17,24 @@ To develop the Hospital management System using Star UML tool.
 # DIAGRAMS:
 (upload all 6 diagrams)
 USECASE DIAGRAM
-<img width="1192" height="885" alt="usecase" src="https://github.com/user-attachments/assets/74f3f74f-1f5f-4b62-b3d4-05024c518fa4" />
+<img width="1008" height="952" alt="image" src="https://github.com/user-attachments/assets/f75732ce-32a4-4f8f-a9de-794dbfbc9594" />
+
 CLASS DIAGRAM
-<img width="1127" height="886" alt="class" src="https://github.com/user-attachments/assets/0711aaf1-c605-4a63-b326-698201b62b9a" />
+<img width="1102" height="733" alt="image" src="https://github.com/user-attachments/assets/91b7e94c-b296-466b-8d92-9727fb53e79c" />
+
 ACTIVITY DIAGRAM
-<img width="816" height="956" alt="activity" src="https://github.com/user-attachments/assets/45968576-fd11-4adf-83e2-711ce8166aff" />
+<img width="662" height="677" alt="image" src="https://github.com/user-attachments/assets/946b518f-fe1f-44da-8fc4-3b67133190fe" />
+
 SEQUENCE DIAGRAM
-<img width="1090" height="906" alt="seq" src="https://github.com/user-attachments/assets/76c90168-d047-4a5c-b3f1-4ea3c76637b9" />
+<img width="1092" height="822" alt="image" src="https://github.com/user-attachments/assets/a2388d97-7fea-4e06-8ea1-b9c12e019b7a" />
+
 PACKAGE DIRAGRAM
-<img width="1112" height="877" alt="pack" src="https://github.com/user-attachments/assets/ff12f8dd-35f0-4a4a-864f-93c51b0f06e3" />
+<img width="1182" height="800" alt="image" src="https://github.com/user-attachments/assets/6f4684ba-9b1e-4ec5-80fc-b11e331edc6a" />
+
 COMMUNICATION DIAGRAM
-<img width="1152" height="897" alt="communication" src="https://github.com/user-attachments/assets/f8c873dd-e941-44c6-92c3-11ce51937564" />
+
+<img width="921" height="613" alt="image" src="https://github.com/user-attachments/assets/62854dff-25f0-4f70-8c53-56a22cddbb17" />
+
 
 # RESULT:
 
